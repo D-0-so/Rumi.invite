@@ -4,18 +4,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Begin Jekyll SEO tag v2.8.0 -->
 <meta name="generator" content="Jekyll v3.10.0">
-<meta property="og:title" content="Rumi.invite">
+<meta property="og:title" content="">
 <meta property="og:locale" content="en_US">
 <meta name="description" content="Invitation">
 <meta property="og:description" content="Invitation">
 <link rel="canonical" href="https://d-0-so.github.io/Rumi.invite/">
 <meta property="og:url" content="https://d-0-so.github.io/Rumi.invite/">
-<meta property="og:site_name" content="Rumi.invite">
+<meta property="og:site_name" content="">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
-<meta property="twitter:title" content="Rumi.invite">
+<meta property="twitter:title" content="">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","description":"Invitation","headline":"Rumi.invite","name":"Rumi.invite","url":"https://d-0-so.github.io/Rumi.invite/"}</script>
 <!-- End Jekyll SEO tag -->
     <style class="anchorjs"></style><link rel="stylesheet" href="/Rumi.invite/assets/css/style.css?v=91c5792018a779610971f3491af642709a583980">
     <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
